@@ -1,0 +1,111 @@
+/* Base styling */
+body {
+  background-color: #fdf6e3; /* matte pale yellow */
+  font-family: 'Segoe UI', sans-serif;
+  color: #2c2c2c;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background-color: #b22222; /* matte red accent */
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 4px solid #8b0000;
+}
+h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+/* Navigation */
+nav {
+  background-color: #8b0000;
+  padding: 10px;
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+nav li {
+  display: inline;
+  margin: 0 15px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #fdf6e3; /* pale yellow hover */
+}
+nav a:visited {
+  color: #ffcccb; /* soft red visited */
+}
+
+/* Sections */
+section {
+  padding: 20px 40px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+h2 {
+  color: #b22222;
+  border-bottom: 2px solid #b22222;
+  padding-bottom: 5px;
+}
+p {
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* Footer */
+footer {
+  background-color: #8b0000;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Box model and positioning (for future image placement) */
+section {
+  position: relative;
+}
+img {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  max-width: 200px;
+  border: 2px solid #b22222;
+  padding: 5px;
+  margin: 10px;
+}
+.guitar-section {
+  display: flex;
+  justify-content: space-between; /* pushes text left, image right */
+  align-items: flex-start;
+  gap: 40px; /* increases space between text and image */
+}
+
+.guitar-text {
+  flex: 2;
+  margin-right: 100px; /* nudges text left */
+}
+
+.guitar-image {
+  flex: 0;
+  margin-left: 100px; /* pushes image to far right */
+}
+
+.guitar-image img {
+  width: 250px;
+  height: auto;
+  border: 2px solid #b22222;
+  padding: 5px;
+  background-color: #fff8dc;
+}
